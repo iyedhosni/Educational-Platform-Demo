@@ -1,0 +1,14 @@
+# Cache images in this directory aggressively
+<IfModule mod_headers.c>
+    # Cache for 1 year - version parameters ensure cache busting when needed
+    Header set Cache-Control "public, max-age=31536000, immutable"
+    Header unset Pragma
+    Header unset ETag
+    FileETag None
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 year"
+</IfModule>
+

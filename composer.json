@@ -1,0 +1,19 @@
+{
+    "name": "educational-platform/platform",
+    "description": "Educational platform",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "EducationalPlatform\\": "includes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
+
+

@@ -1,0 +1,21 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Clean geometric pattern background -->
+  <defs>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="#f8f9fa"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#e9ecef" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  
+  <!-- Subtle geometric shapes -->
+  <circle cx="300" cy="200" r="150" fill="#e3f2fd" opacity="0.3"/>
+  <circle cx="1600" cy="800" r="200" fill="#e8f5e9" opacity="0.3"/>
+  <rect x="1200" y="100" width="400" height="400" fill="#fff3e0" opacity="0.2" transform="rotate(15 1400 300)"/>
+  <rect x="100" y="700" width="300" height="300" fill="#fce4ec" opacity="0.2" transform="rotate(-10 250 850)"/>
+</svg>
+
+
+
+

@@ -1,0 +1,10 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#2ecc71"/>
+  <circle cx="150" cy="110" r="50" fill="#ffffff"/>
+  <path d="M 80 220 Q 150 180 220 220 L 220 300 L 80 300 Z" fill="#ffffff"/>
+  <text x="150" y="260" font-family="Arial" font-size="24" fill="#2ecc71" text-anchor="middle" font-weight="bold">SM</text>
+</svg>
+
+
+
+

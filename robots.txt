@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+Allow: /ForumBeta/
+Allow: /ForumBeta/post.php
+Allow: /ForumBeta/index.php
+Allow: /ForumBeta/profile.php
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /config/
+Disallow: /vendor/
+Disallow: /node_modules/
+Disallow: /ForumBeta/api/
+Disallow: /ForumBeta/uploads/
+Disallow: /student/
+Disallow: /teacher/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://weult.com/educational-platform/sitemap.xml
+
